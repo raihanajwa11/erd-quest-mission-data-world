@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-offline/
+public/downloads/
+.DS_Store
+*.local
